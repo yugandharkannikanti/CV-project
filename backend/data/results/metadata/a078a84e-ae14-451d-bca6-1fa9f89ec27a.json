@@ -1,0 +1,12 @@
+{
+    "objects": [
+        {
+            "class": "person",
+            "confidence": 0.897
+        },
+        {
+            "class": "person",
+            "confidence": 0.5
+        }
+    ]
+}

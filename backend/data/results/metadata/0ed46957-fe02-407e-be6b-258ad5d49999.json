@@ -1,0 +1,60 @@
+{
+    "objects": [
+        {
+            "class": "person",
+            "confidence": 0.871
+        },
+        {
+            "class": "person",
+            "confidence": 0.83
+        },
+        {
+            "class": "person",
+            "confidence": 0.813
+        },
+        {
+            "class": "person",
+            "confidence": 0.679
+        },
+        {
+            "class": "person",
+            "confidence": 0.653
+        },
+        {
+            "class": "person",
+            "confidence": 0.567
+        },
+        {
+            "class": "person",
+            "confidence": 0.547
+        },
+        {
+            "class": "person",
+            "confidence": 0.513
+        },
+        {
+            "class": "person",
+            "confidence": 0.454
+        },
+        {
+            "class": "person",
+            "confidence": 0.447
+        },
+        {
+            "class": "person",
+            "confidence": 0.397
+        },
+        {
+            "class": "person",
+            "confidence": 0.368
+        },
+        {
+            "class": "person",
+            "confidence": 0.326
+        },
+        {
+            "class": "person",
+            "confidence": 0.276
+        }
+    ]
+}
